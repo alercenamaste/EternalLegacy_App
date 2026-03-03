@@ -1,0 +1,48 @@
+EternalLegacy/
+│
+├── App.tsx
+├── app.json
+├── package.json
+│
+└── src/
+    ├── navigation/
+    │   ├── RootNavigator.tsx
+    │   ├── AuthStack.tsx
+    │   └── MainTabs.tsx
+    │
+    ├── screens/
+    │   ├── auth/
+    │   │    └── LoginScreen.tsx
+    │   │
+    │   ├── main/
+    │   │    ├── HomeScreen.tsx
+    │   │    ├── UploadScreen.tsx
+    │   │    ├── PreviewScreen.tsx
+    │   │    ├── ServicesScreen.tsx
+    │   │    ├── CartScreen.tsx
+    │   │    └── ProfileScreen.tsx
+    │
+    ├── components/
+    │   ├── MemoryCard.tsx
+    │   ├── AnimatedButton.tsx
+    │   ├── ProgressBar.tsx
+    │   ├── CartItem.tsx
+    │   └── Header.tsx
+    │
+    ├── context/
+    │   ├── AuthContext.tsx
+    │   ├── MemoryContext.tsx
+    │   └── CartContext.tsx
+    │
+    ├── services/
+    │   ├── api.ts
+    │   ├── uploadService.ts
+    │   └── paymentService.ts
+    │
+    ├── theme/
+    │   ├── colors.ts
+    │   ├── spacing.ts
+    │   └── typography.ts
+    │
+    └── utils/
+        └── fileValidation.ts
